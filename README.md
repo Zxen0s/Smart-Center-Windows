@@ -12,9 +12,8 @@
 
 - **🎯 Smart Taskbar-Aware Centering**: Automatically detects taskbar position and centers windows in the visible workspace
 - **⚡ Flash-Free Movement**: Smooth window positioning without visual glitches
-- **🎨 Dynamic System Tray Menu**: Real-time status updates with checkmarks and theme indicators
+- **🎨 Dynamic System Tray Menu**: Real-time status updates with checkmarks
 - **🔍 Advanced Taskbar Detection**: Multiple detection methods for reliable taskbar positioning
-- **🌙 Theme Detection**: Automatically adapts to Windows dark/light theme
 - **📦 Professional Installer**: Clean installation with uninstaller and startup options
 - **⚙️ Toggle Controls**: Easy enable/disable via system tray menu
 
@@ -88,7 +87,6 @@ Once the application is running, it will automatically monitor for new windows a
 
 - **Automatic Taskbar Detection**: Detects if taskbar is visible or auto-hidden
 - **Flash-Free Movement**: Windows move smoothly without visual glitches
-- **Theme Adaptation**: Automatically adapts to Windows dark/light theme
 - **Real-Time Status**: System tray menu shows current status with checkmarks
 
 ## How It Works
